@@ -1,0 +1,16 @@
+{
+  "mode": "observe",
+  "loop_ms": 8000,
+
+  "memory_budget_mb": 4096,
+
+  "entry_threshold": 2.8,
+  "exit_threshold": 2.0,
+  "recovery_threshold": 1.85,
+
+  "avg_window": 12,
+
+  "max_failed_cycles": 3,
+  "baseline_improvement_ratio": 0.15,
+  "clamp_state": "CLAMPED"
+}
